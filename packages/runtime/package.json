@@ -1,0 +1,29 @@
+{
+  "name": "ace-ui",
+  "version": "1.0.0",
+  "description": "",
+  "main": "dist/ace-ui.js",
+  "files": [
+    "dist/ace-ui.js"
+  ],
+  "scripts": {
+    "prepack": "npm run build",
+    "build": "rollup -c",
+    "lint": "eslint src",
+    "lint:fix": "eslint src --fix",
+    "test": "vitest",
+    "test:run":"vitest run"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "eslint": "^9.38.0",
+    "jsdom": "^27.0.1",
+    "rollup": "^4.52.5",
+    "rollup-plugin-cleanup": "^3.2.1",
+    "rollup-plugin-filesize": "^10.0.0",
+    "vitest": "^3.2.4"
+  }
+}

@@ -1,0 +1,4 @@
+- create a dom types object to preserve constants
+- create an h function to return hypertext markup
+- mapped children to mapTextNode with without null method that filters the null values
+- created an hString method to avoid clutter of storing a string with unnecessary text
