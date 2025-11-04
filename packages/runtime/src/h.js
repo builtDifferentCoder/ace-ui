@@ -13,3 +13,10 @@ export function h(tag, props = {}, children = []) {
     children: mapTextNode(withoutNulls(children)),
   };
 }
+
+export function hFragment(vNodes) {
+  return {
+    type: DOM_TYPES.FRAGMENT,
+    children: mapTextNode(withoutNulls(vNodes)),
+  };
+}
